@@ -15,7 +15,7 @@ The goal of this project is to combine tennis court data with U.S. county popula
 
 - **Tennis Courts Data**: `tennis_courts.csv`  
   Includes court locations, type, surface, and amenities. 
-  Note: This dataset is missing significant data, and tends to only contain tennis courts in urban counties.
+  **Note**: This dataset is missing significant data, and tends to only contain tennis courts in urban counties.
 
 - **County Population Data**: `counties.csv`  
   Contains county-level population estimates for multiple years.  
@@ -44,14 +44,7 @@ The goal of this project is to combine tennis court data with U.S. county popula
      - **Tennis courts per 10,000 people**
      - **Number of courts**
    - Highlighted counties with courts while showing the full continental U.S. outline in light gray  
-   - Removed counties with zero courts to focus on actual court availability
-
-## Key Findings
-
-- Many counties have few or no tennis courts relative to population  
-- The top underserved counties (by population and low court density) are highlighted for potential investment  
-- Visualizations clearly show geographic disparities in tennis court availability
-
+   - Removed counties with zero courts to focus only on available data
 ## Technologies & Libraries
 
 - Python 3  
